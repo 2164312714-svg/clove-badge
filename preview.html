@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clove Badge Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+      background: #18181b;
+      color: #f4f4f5;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: center;
+    }
+    .panel {
+      width: 720px;
+      padding: 24px 30px;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .panel-dark {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      color: #c9d1d9;
+    }
+    .panel-light {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
+      color: #24292f;
+    }
+    .label {
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel panel-dark">
+    <div class="label">Dark Mode (&lt;img&gt; embed — #0d1117)</div>
+    <img src="./clove-badge.svg" width="660" height="148" alt="Clove Badge Dark">
+  </div>
+  <div class="panel panel-light">
+    <div class="label">Light Mode (&lt;img&gt; embed — #ffffff)</div>
+    <img src="./clove-badge.svg" width="660" height="148" alt="Clove Badge Light">
+  </div>
+</body>
+</html>
