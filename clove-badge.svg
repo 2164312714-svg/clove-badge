@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="148" viewBox="0 0 660 148" role="img" aria-label="@Clove 正在雪夜里优雅摸鱼 · 灵感加载中">
+  <defs>
+    <!-- Card & Rim Gradients -->
+    <linearGradient id="sp-body-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#24252b"/>
+      <stop offset="52%" stop-color="#1b1c21"/>
+      <stop offset="100%" stop-color="#15161a"/>
+    </linearGradient>
+
+    <linearGradient id="sp-outer-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a6173" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#353842" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <!-- Feathered Corner Frost Haze -->
+    <radialGradient id="sp-frost-tr" cx="94%" cy="12%" r="36%" fx="96%" fy="8%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.30"/>
+      <stop offset="32%" stop-color="#bae6fd" stop-opacity="0.13"/>
+      <stop offset="68%" stop-color="#94a3b8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sp-frost-bl" cx="7%" cy="89%" r="33%" fx="5%" fy="93%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.26"/>
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.10"/>
+      <stop offset="70%" stop-color="#94a3b8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft Snowflake Glow Gradient (luminous on dark, clean icy-blue on light) -->
+    <radialGradient id="sp-flake-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="48%" stop-color="#e0f2fe" stop-opacity="0.88"/>
+      <stop offset="82%" stop-color="#93c5fd" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 3-Layer Sculpted Snowdrift Gradients -->
+    <linearGradient id="sp-snow-ridge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#64748b" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="sp-snow-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="58%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <!-- Flowing Multi-Hue Starry-Gild Gradient Border -->
+    <linearGradient id="sp-starry-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa">
+        <animate attributeName="stop-color" values="#60a5fa;#c084fc;#fde047;#38bdf8;#60a5fa" dur="5.4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#c084fc">
+        <animate attributeName="stop-color" values="#c084fc;#fde047;#38bdf8;#60a5fa;#c084fc" dur="5.4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#fde047">
+        <animate attributeName="stop-color" values="#fde047;#38bdf8;#60a5fa;#c084fc;#fde047" dur="5.4s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Soft Border Glow Filter with Padded Bounds -->
+    <filter id="sp-border-glow" x="-6%" y="-25%" width="112%" height="150%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+
+    <!-- Blue Send Button Gradient -->
+    <linearGradient id="sp-send-btn" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <!-- 4-Color Gemini 4-Point Star -->
+    <clipPath id="sp-star-clip">
+      <path d="M 8 0 C 8.4 4.7 11.3 7.6 16 8 C 11.3 8.4 8.4 11.3 8 16 C 7.6 11.3 4.7 8.4 0 8 C 4.7 7.6 7.6 4.7 8 0 Z"/>
+    </clipPath>
+    <radialGradient id="sp-star-red" cx="15%" cy="15%" r="72%">
+      <stop offset="0%" stop-color="#ea4335"/>
+      <stop offset="65%" stop-color="#ea4335" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ea4335" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp-star-yel" cx="20%" cy="88%" r="70%">
+      <stop offset="0%" stop-color="#fbbc05"/>
+      <stop offset="65%" stop-color="#fbbc05" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#fbbc05" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp-star-grn" cx="88%" cy="85%" r="70%">
+      <stop offset="0%" stop-color="#34a853"/>
+      <stop offset="65%" stop-color="#34a853" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#34a853" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Clips -->
+    <clipPath id="sp-sky-clip">
+      <rect x="0" y="0" width="660" height="61.7"/>
+    </clipPath>
+    <clipPath id="sp-pill-clip">
+      <rect x="6" y="62" width="648" height="82" rx="20"/>
+    </clipPath>
+
+    <!-- Reusable Shapes (Centered at 0,0) -->
+    <path id="sp-sparkle" d="M 0 -5.2 C 0.6 -1.5 1.5 -0.6 5.2 0 C 1.5 0.6 0.6 1.5 0 5.2 C -0.6 1.5 -1.5 0.6 -5.2 0 C -1.5 -0.6 -0.6 -1.5 0 -5.2 Z"/>
+    <g id="sp-crystal" stroke-linecap="round" fill="none">
+      <line x1="0" y1="-3.0" x2="0" y2="3.0"/>
+      <line x1="-2.6" y1="-1.5" x2="2.6" y2="1.5"/>
+      <line x1="-2.6" y1="1.5" x2="2.6" y2="-1.5"/>
+    </g>
+
+    <style>
+      @keyframes sp-fall-1 {
+        0%   { transform: translate(0px, -10px); opacity: 0; }
+        12%  { opacity: 0.94; }
+        50%  { transform: translate(9px, 31px); opacity: 0.90; }
+        86%  { opacity: 0.80; }
+        100% { transform: translate(-5px, 72px); opacity: 0; }
+      }
+      @keyframes sp-fall-2 {
+        0%   { transform: translate(0px, -10px); opacity: 0; }
+        12%  { opacity: 0.88; }
+        50%  { transform: translate(-10px, 31px); opacity: 0.84; }
+        86%  { opacity: 0.74; }
+        100% { transform: translate(6px, 72px); opacity: 0; }
+      }
+      @keyframes sp-fall-3 {
+        0%   { transform: translate(0px, -8px); opacity: 0; }
+        14%  { opacity: 0.78; }
+        50%  { transform: translate(5px, 30px); opacity: 0.74; }
+        88%  { opacity: 0.66; }
+        100% { transform: translate(-2px, 70px); opacity: 0; }
+      }
+      @keyframes sp-crystal-fall-r {
+        0%   { transform: translate(0px, -10px) rotate(0deg); opacity: 0; }
+        16%  { opacity: 0.92; }
+        52%  { transform: translate(11px, 30px) rotate(120deg); opacity: 0.86; }
+        86%  { opacity: 0.76; }
+        100% { transform: translate(-4px, 71px) rotate(240deg); opacity: 0; }
+      }
+      @keyframes sp-crystal-fall-l {
+        0%   { transform: translate(0px, -10px) rotate(0deg); opacity: 0; }
+        16%  { opacity: 0.90; }
+        52%  { transform: translate(-11px, 30px) rotate(-110deg); opacity: 0.84; }
+        86%  { opacity: 0.74; }
+        100% { transform: translate(5px, 71px) rotate(-220deg); opacity: 0; }
+      }
+      @keyframes sg-twinkle {
+        0%, 100% { transform: scale(0.45) rotate(0deg); opacity: 0.28; }
+        50%      { transform: scale(1.15) rotate(18deg); opacity: 0.98; }
+      }
+
+      .sf-a { animation: sp-fall-1 linear infinite; }
+      .sf-b { animation: sp-fall-2 linear infinite; }
+      .sf-c { animation: sp-fall-3 linear infinite; }
+      .sc-r {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: sp-crystal-fall-r ease-in-out infinite;
+      }
+      .sc-l {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: sp-crystal-fall-l ease-in-out infinite;
+      }
+      .sg-st {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation-name: sg-twinkle;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- 1. Falling Snow Sky: Luminous Soft Snowflakes + 5 Delicate 6-Point Crystals -->
+  <g clip-path="url(#sp-sky-clip)" data-snow-sky="1">
+    <!-- Far Layer (10 distant icy flakes) -->
+    <g transform="translate(26, 0)"><circle class="sf-c" cx="0" cy="0" r="1.4" fill="url(#sp-flake-glow)" style="animation-duration: 24.5s; animation-delay: -6.2s;"/></g>
+    <g transform="translate(76, 0)"><circle class="sf-c" cx="0" cy="0" r="1.6" fill="url(#sp-flake-glow)" style="animation-duration: 27.1s; animation-delay: -19.4s;"/></g>
+    <g transform="translate(134, 0)"><circle class="sf-c" cx="0" cy="0" r="1.3" fill="url(#sp-flake-glow)" style="animation-duration: 22.8s; animation-delay: -11.0s;"/></g>
+    <g transform="translate(196, 0)"><circle class="sf-c" cx="0" cy="0" r="1.5" fill="url(#sp-flake-glow)" style="animation-duration: 26.4s; animation-delay: -3.5s;"/></g>
+    <g transform="translate(258, 0)"><circle class="sf-c" cx="0" cy="0" r="1.4" fill="url(#sp-flake-glow)" style="animation-duration: 28.9s; animation-delay: -14.8s;"/></g>
+    <g transform="translate(324, 0)"><circle class="sf-c" cx="0" cy="0" r="1.5" fill="url(#sp-flake-glow)" style="animation-duration: 23.7s; animation-delay: -8.1s;"/></g>
+    <g transform="translate(388, 0)"><circle class="sf-c" cx="0" cy="0" r="1.3" fill="url(#sp-flake-glow)" style="animation-duration: 29.3s; animation-delay: -21.7s;"/></g>
+    <g transform="translate(456, 0)"><circle class="sf-c" cx="0" cy="0" r="1.6" fill="url(#sp-flake-glow)" style="animation-duration: 25.0s; animation-delay: -4.9s;"/></g>
+    <g transform="translate(528, 0)"><circle class="sf-c" cx="0" cy="0" r="1.4" fill="url(#sp-flake-glow)" style="animation-duration: 26.8s; animation-delay: -16.5s;"/></g>
+    <g transform="translate(604, 0)"><circle class="sf-c" cx="0" cy="0" r="1.5" fill="url(#sp-flake-glow)" style="animation-duration: 24.1s; animation-delay: -2.6s;"/></g>
+
+    <!-- Mid Layer (11 soft glowing flakes) -->
+    <g transform="translate(46, 0)"><circle class="sf-a" cx="0" cy="0" r="2.2" fill="url(#sp-flake-glow)" style="animation-duration: 17.6s; animation-delay: -5.4s;"/></g>
+    <g transform="translate(104, 0)"><circle class="sf-b" cx="0" cy="0" r="2.4" fill="url(#sp-flake-glow)" style="animation-duration: 19.2s; animation-delay: -13.1s;"/></g>
+    <g transform="translate(162, 0)"><circle class="sf-a" cx="0" cy="0" r="2.0" fill="url(#sp-flake-glow)" style="animation-duration: 18.4s; animation-delay: -9.2s;"/></g>
+    <g transform="translate(222, 0)"><circle class="sf-b" cx="0" cy="0" r="2.3" fill="url(#sp-flake-glow)" style="animation-duration: 20.5s; animation-delay: -1.8s;"/></g>
+    <g transform="translate(282, 0)"><circle class="sf-a" cx="0" cy="0" r="2.1" fill="url(#sp-flake-glow)" style="animation-duration: 16.9s; animation-delay: -11.5s;"/></g>
+    <g transform="translate(346, 0)"><circle class="sf-b" cx="0" cy="0" r="2.4" fill="url(#sp-flake-glow)" style="animation-duration: 18.8s; animation-delay: -6.7s;"/></g>
+    <g transform="translate(412, 0)"><circle class="sf-a" cx="0" cy="0" r="2.1" fill="url(#sp-flake-glow)" style="animation-duration: 21.1s; animation-delay: -15.4s;"/></g>
+    <g transform="translate(474, 0)"><circle class="sf-b" cx="0" cy="0" r="2.3" fill="url(#sp-flake-glow)" style="animation-duration: 17.3s; animation-delay: -4.0s;"/></g>
+    <g transform="translate(538, 0)"><circle class="sf-a" cx="0" cy="0" r="2.2" fill="url(#sp-flake-glow)" style="animation-duration: 19.7s; animation-delay: -12.3s;"/></g>
+    <g transform="translate(590, 0)"><circle class="sf-b" cx="0" cy="0" r="2.4" fill="url(#sp-flake-glow)" style="animation-duration: 18.0s; animation-delay: -7.9s;"/></g>
+    <g transform="translate(636, 0)"><circle class="sf-a" cx="0" cy="0" r="2.0" fill="url(#sp-flake-glow)" style="animation-duration: 20.1s; animation-delay: -16.8s;"/></g>
+
+    <!-- Near Layer (9 larger soft-halo flakes) -->
+    <g transform="translate(62, 0)"><circle class="sf-b" cx="0" cy="0" r="3.0" fill="url(#sp-flake-glow)" style="animation-duration: 14.2s; animation-delay: -2.1s;"/></g>
+    <g transform="translate(148, 0)"><circle class="sf-a" cx="0" cy="0" r="2.8" fill="url(#sp-flake-glow)" style="animation-duration: 15.6s; animation-delay: -10.4s;"/></g>
+    <g transform="translate(210, 0)"><circle class="sf-b" cx="0" cy="0" r="3.1" fill="url(#sp-flake-glow)" style="animation-duration: 13.7s; animation-delay: -6.8s;"/></g>
+    <g transform="translate(304, 0)"><circle class="sf-a" cx="0" cy="0" r="2.9" fill="url(#sp-flake-glow)" style="animation-duration: 14.9s; animation-delay: -12.0s;"/></g>
+    <g transform="translate(368, 0)"><circle class="sf-b" cx="0" cy="0" r="3.2" fill="url(#sp-flake-glow)" style="animation-duration: 15.3s; animation-delay: -3.7s;"/></g>
+    <g transform="translate(432, 0)"><circle class="sf-a" cx="0" cy="0" r="2.7" fill="url(#sp-flake-glow)" style="animation-duration: 13.9s; animation-delay: -8.9s;"/></g>
+    <g transform="translate(494, 0)"><circle class="sf-b" cx="0" cy="0" r="3.1" fill="url(#sp-flake-glow)" style="animation-duration: 16.1s; animation-delay: -13.5s;"/></g>
+    <g transform="translate(556, 0)"><circle class="sf-a" cx="0" cy="0" r="2.8" fill="url(#sp-flake-glow)" style="animation-duration: 14.5s; animation-delay: -1.4s;"/></g>
+    <g transform="translate(618, 0)"><circle class="sf-b" cx="0" cy="0" r="3.0" fill="url(#sp-flake-glow)" style="animation-duration: 15.1s; animation-delay: -9.6s;"/></g>
+
+    <!-- 5 Delicate 6-Point Rotating Snow Crystals (visible on both light & dark) -->
+    <g transform="translate(92, 0)"><use href="#sp-crystal" class="sc-r" stroke="#93c5fd" stroke-width="0.95" transform="scale(0.95)" style="animation-duration: 16.5s; animation-delay: -4.2s;"/></g>
+    <g transform="translate(242, 0)"><use href="#sp-crystal" class="sc-l" stroke="#cbd5e1" stroke-width="0.9" transform="scale(0.9)" style="animation-duration: 19.8s; animation-delay: -11.7s;"/></g>
+    <g transform="translate(362, 0)"><use href="#sp-crystal" class="sc-r" stroke="#7dd3fc" stroke-width="1.0" transform="scale(1.05)" style="animation-duration: 15.4s; animation-delay: -7.1s;"/></g>
+    <g transform="translate(486, 0)"><use href="#sp-crystal" class="sc-l" stroke="#93c5fd" stroke-width="0.95" transform="scale(0.92)" style="animation-duration: 21.2s; animation-delay: -14.3s;"/></g>
+    <g transform="translate(580, 0)"><use href="#sp-crystal" class="sc-r" stroke="#bae6fd" stroke-width="0.95" transform="scale(1.0)" style="animation-duration: 17.6s; animation-delay: -2.8s;"/></g>
+  </g>
+
+  <!-- 2. Sculpted 3-Layer Winter Snowdrift Along Top Border -->
+  <g data-snow-pile="accumulating">
+    <g transform="translate(0, 60.5)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 0.88;1 1.02;1 1.12;1 0.98;1 0.88" dur="22s" repeatCount="indefinite"/>
+        <!-- Layer A: Cool slate-ice shadow ridge (ensures crisp silhouette on white pages) -->
+        <path d="M 20 0 Q 48 -8.2 88 -4.2 Q 130 -9.0 178 -3.4 Q 228 -8.6 282 -3.8 Q 336 -9.2 388 -3.4 Q 442 -8.8 494 -3.6 Q 546 -8.5 594 -3.8 Q 620 -6.4 640 0 Z" fill="url(#sp-snow-ridge)"/>
+        <!-- Layer B: Sculpted snow body -->
+        <path d="M 24 0 Q 52 -6.8 92 -3.0 Q 134 -7.7 180 -2.4 Q 230 -7.2 284 -2.7 Q 338 -7.9 390 -2.4 Q 444 -7.4 496 -2.6 Q 548 -7.1 596 -2.7 Q 619 -5.0 636 0 Z" fill="url(#sp-snow-body)" stroke="#94a3b8" stroke-opacity="0.48" stroke-width="0.65"/>
+        <!-- Faceted cool-blue snow shadow pockets -->
+        <path d="M 102 -2.6 Q 132 -6.2 162 -2.8 Q 132 -1.2 102 -2.6 Z" fill="#94a3b8" opacity="0.38"/>
+        <path d="M 248 -2.8 Q 274 -5.8 302 -2.6 Q 275 -1.1 248 -2.8 Z" fill="#94a3b8" opacity="0.35"/>
+        <path d="M 404 -2.5 Q 436 -6.1 468 -2.6 Q 436 -1.0 404 -2.5 Z" fill="#94a3b8" opacity="0.38"/>
+        <path d="M 546 -2.7 Q 574 -5.9 600 -2.4 Q 573 -1.0 546 -2.7 Z" fill="#94a3b8" opacity="0.34"/>
+        <!-- Layer C: Crisp white crest highlights + gentle rim overhang -->
+        <path d="M 46 -4.5 Q 64 -6.0 82 -4.0" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round" opacity="0.9"/>
+        <path d="M 124 -5.8 Q 146 -7.1 168 -4.4" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.92"/>
+        <path d="M 326 -5.9 Q 350 -7.3 374 -4.5" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.92"/>
+        <path d="M 442 -5.5 Q 466 -6.9 488 -4.3" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round" opacity="0.9"/>
+        <path d="M 176 0 Q 186 2.1 196 0 Z" fill="#e2e8f0" opacity="0.88"/>
+        <path d="M 384 0 Q 395 2.3 406 0 Z" fill="#e2e8f0" opacity="0.88"/>
+        <path d="M 532 0 Q 542 1.9 552 0 Z" fill="#e2e8f0" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- 4 Twinkling Snow-Glint Sparkles -->
+    <circle cx="142" cy="54.2" r="1.25" fill="#ffffff" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="0.4">
+      <animate attributeName="opacity" values="0.1;0.96;0.1" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="272" cy="54.8" r="1.15" fill="#e0f2fe" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="0.35">
+      <animate attributeName="opacity" values="0.1;0.92;0.1" dur="4.1s" begin="-1.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="378" cy="53.9" r="1.35" fill="#ffffff" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="0.4">
+      <animate attributeName="opacity" values="0.1;0.95;0.1" dur="3.7s" begin="-1.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="538" cy="54.5" r="1.25" fill="#ffffff" stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="0.4">
+      <animate attributeName="opacity" values="0.1;0.94;0.1" dur="2.9s" begin="-2.3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- 3. Card Body, Outer Halo & Feathered Corner Rime Frost -->
+  <rect x="3.5" y="59.5" width="653" height="87" rx="22.5" fill="#121316" fill-opacity="0.88" stroke="#2d3038" stroke-width="1"/>
+  <rect x="6" y="62" width="648" height="82" rx="20" fill="url(#sp-body-bg)" stroke="url(#sp-outer-rim)" stroke-width="1.15"/>
+
+  <g clip-path="url(#sp-pill-clip)">
+    <!-- Frost Corner Haze -->
+    <rect x="6" y="62" width="648" height="82" fill="url(#sp-frost-tr)"/>
+    <rect x="6" y="62" width="648" height="82" fill="url(#sp-frost-bl)"/>
+
+    <!-- Inner Glass Top Specular Bevel & Subtle Bottom Edge Shadow -->
+    <line x1="26" y1="63.3" x2="634" y2="63.3" stroke="#f8fafc" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="26" y1="142.8" x2="634" y2="142.8" stroke="#000000" stroke-opacity="0.35" stroke-width="1.1"/>
+
+    <!-- Top-Right Feathered Window Rime Frost (short branched crystalline needles) -->
+    <g stroke="#e0f2fe" stroke-width="0.55" stroke-linecap="round" fill="none">
+      <path d="M 651 66 L 641 72 M 646 69 L 644 64 M 646 69 L 650 74" stroke-opacity="0.34"/>
+      <path d="M 642 63 L 633 70 M 638 66 L 635 62 M 638 66 L 640 72" stroke-opacity="0.28"/>
+      <path d="M 652 75 L 642 79 M 647 77 L 645 73 M 647 77 L 649 82" stroke-opacity="0.26"/>
+      <path d="M 631 64 L 623 69 M 627 66 L 625 63 M 627 66 L 629 71" stroke-opacity="0.22"/>
+      <path d="M 651 84 L 643 87 M 647 85 L 646 82 M 647 85 L 648 90" stroke-opacity="0.22"/>
+      <path d="M 636 74 L 628 78 M 632 76 L 630 73" stroke-opacity="0.18"/>
+      <path d="M 621 65 L 614 69 M 617 67 L 616 64" stroke-opacity="0.15"/>
+      <path d="M 644 82 L 637 86 M 641 84 L 639 81" stroke-opacity="0.16"/>
+    </g>
+    <!-- Top-Right Graduated Frost Dust (24 fine speckles) -->
+    <g fill="#f1f5f9">
+      <circle cx="648" cy="68" r="1.05" opacity="0.65"/>
+      <circle cx="643" cy="65" r="0.75" opacity="0.72"/>
+      <circle cx="639" cy="71" r="1.15" opacity="0.58"/>
+      <circle cx="634" cy="66" r="0.80" opacity="0.66"/>
+      <circle cx="629" cy="70" r="0.65" opacity="0.55"/>
+      <circle cx="624" cy="65" r="0.85" opacity="0.52"/>
+      <circle cx="618" cy="68" r="0.60" opacity="0.45"/>
+      <circle cx="612" cy="65" r="0.55" opacity="0.38"/>
+      <circle cx="649" cy="76" r="0.95" opacity="0.60"/>
+      <circle cx="644" cy="79" r="0.70" opacity="0.58"/>
+      <circle cx="637" cy="77" r="0.85" opacity="0.48"/>
+      <circle cx="631" cy="75" r="0.60" opacity="0.44"/>
+      <circle cx="624" cy="74" r="0.55" opacity="0.36"/>
+      <circle cx="648" cy="84" r="0.90" opacity="0.52"/>
+      <circle cx="642" cy="86" r="0.65" opacity="0.48"/>
+      <circle cx="635" cy="83" r="0.60" opacity="0.38"/>
+      <circle cx="646" cy="91" r="0.75" opacity="0.40"/>
+      <circle cx="639" cy="90" r="0.50" opacity="0.32"/>
+      <circle cx="628" cy="81" r="0.50" opacity="0.30"/>
+      <circle cx="615" cy="73" r="0.48" opacity="0.28"/>
+      <circle cx="606" cy="67" r="0.50" opacity="0.26"/>
+      <circle cx="645" cy="72" r="0.55" fill="#bae6fd" opacity="0.68"/>
+      <circle cx="633" cy="69" r="0.55" fill="#bae6fd" opacity="0.60"/>
+      <circle cx="641" cy="81" r="0.50" fill="#bae6fd" opacity="0.52"/>
+    </g>
+
+    <!-- Bottom-Left Feathered Window Rime Frost -->
+    <g stroke="#e0f2fe" stroke-width="0.55" stroke-linecap="round" fill="none">
+      <path d="M 9 138 L 18 132 M 13 135 L 11 131 M 13 135 L 16 138" stroke-opacity="0.32"/>
+      <path d="M 15 142 L 24 136 M 19 139 L 17 135 M 19 139 L 22 142" stroke-opacity="0.26"/>
+      <path d="M 8 129 L 16 125 M 12 127 L 10 123 M 12 127 L 14 130" stroke-opacity="0.24"/>
+      <path d="M 24 142 L 32 137 M 28 139 L 27 136" stroke-opacity="0.20"/>
+      <path d="M 10 121 L 16 118 M 13 119 L 12 116" stroke-opacity="0.16"/>
+      <path d="M 20 132 L 27 128 M 23 130 L 22 127" stroke-opacity="0.16"/>
+    </g>
+    <!-- Bottom-Left Graduated Frost Dust (21 fine speckles) -->
+    <g fill="#f1f5f9">
+      <circle cx="11" cy="136" r="1.05" opacity="0.62"/>
+      <circle cx="16" cy="139" r="0.80" opacity="0.68"/>
+      <circle cx="20" cy="134" r="1.10" opacity="0.55"/>
+      <circle cx="25" cy="139" r="0.75" opacity="0.60"/>
+      <circle cx="31" cy="137" r="0.65" opacity="0.48"/>
+      <circle cx="37" cy="140" r="0.80" opacity="0.45"/>
+      <circle cx="43" cy="138" r="0.55" opacity="0.36"/>
+      <circle cx="10" cy="128" r="0.90" opacity="0.54"/>
+      <circle cx="15" cy="130" r="0.65" opacity="0.56"/>
+      <circle cx="22" cy="128" r="0.70" opacity="0.42"/>
+      <circle cx="28" cy="132" r="0.55" opacity="0.38"/>
+      <circle cx="12" cy="121" r="0.75" opacity="0.42"/>
+      <circle cx="17" cy="124" r="0.55" opacity="0.38"/>
+      <circle cx="10" cy="115" r="0.55" opacity="0.30"/>
+      <circle cx="35" cy="134" r="0.48" opacity="0.28"/>
+      <circle cx="49" cy="140" r="0.50" opacity="0.26"/>
+      <circle cx="26" cy="141" r="0.60" opacity="0.46"/>
+      <circle cx="14" cy="133" r="0.55" fill="#bae6fd" opacity="0.62"/>
+      <circle cx="23" cy="136" r="0.55" fill="#bae6fd" opacity="0.55"/>
+      <circle cx="30" cy="140" r="0.50" fill="#bae6fd" opacity="0.48"/>
+      <circle cx="18" cy="127" r="0.48" fill="#bae6fd" opacity="0.42"/>
+    </g>
+  </g>
+
+  <!-- 4. Flowing Multi-Hue Starry-Gild Border + 6 Haloed Sparkles -->
+  <g data-cosmetic-border="border_starry_gild">
+    <!-- Soft Gaussian Glow Under-Stroke -->
+    <rect x="6" y="62" width="648" height="82" rx="20" fill="none" stroke="url(#sp-starry-grad)" stroke-width="3.6" opacity="0.45" filter="url(#sp-border-glow)"/>
+    <!-- Crisp Multi-Hue Gradient Border -->
+    <rect x="6" y="62" width="648" height="82" rx="20" fill="none" stroke="url(#sp-starry-grad)" stroke-width="1.9" opacity="0.96"/>
+
+    <!-- 6 Twinkling 4-Point Sparkles with Soft Halo Circles -->
+    <g transform="translate(88, 62)">
+      <circle cx="0" cy="0" r="4.2" fill="#fde047" opacity="0.16"/>
+      <use href="#sp-sparkle" class="sg-st" fill="#fde047" transform="scale(0.95)" style="animation-duration: 2.7s; animation-delay: -0.4s;"/>
+    </g>
+    <g transform="translate(332, 62)">
+      <circle cx="0" cy="0" r="4.6" fill="#bae6fd" opacity="0.18"/>
+      <use href="#sp-sparkle" class="sg-st" fill="#bae6fd" transform="scale(1.1)" style="animation-duration: 3.2s; animation-delay: -1.6s;"/>
+    </g>
+    <g transform="translate(566, 62)">
+      <circle cx="0" cy="0" r="3.8" fill="#f5d0fe" opacity="0.16"/>
+      <use href="#sp-sparkle" class="sg-st" fill="#f5d0fe" transform="scale(0.85)" style="animation-duration: 2.6s; animation-delay: -0.9s;"/>
+    </g>
+    <g transform="translate(152, 144)">
+      <circle cx="0" cy="0" r="3.8" fill="#c4b5fd" opacity="0.16"/>
+      <use href="#sp-sparkle" class="sg-st" fill="#c4b5fd" transform="scale(0.85)" style="animation-duration: 3.0s; animation-delay: -2.0s;"/>
+    </g>
+    <g transform="translate(412, 144)">
+      <circle cx="0" cy="0" r="4.5" fill="#7dd3fc" opacity="0.18"/>
+      <use href="#sp-sparkle" class="sg-st" fill="#7dd3fc" transform="scale(1.08)" style="animation-duration: 2.8s; animation-delay: -1.1s;"/>
+    </g>
+    <g transform="translate(598, 144)">
+      <circle cx="0" cy="0" r="3.6" fill="#fde047" opacity="0.16"/>
+      <use href="#sp-sparkle" class="sg-st" fill="#fde047" transform="scale(0.8)" style="animation-duration: 3.4s; animation-delay: -2.3s;"/>
+    </g>
+  </g>
+
+  <!-- 5. Row 1: Prompt Status Text + Smooth Blinking Caret -->
+  <text x="28" y="91" font-family="'PingFang SC','Hiragino Sans GB','Segoe UI','Microsoft YaHei',sans-serif" font-size="14.6" letter-spacing="0.2">
+    <tspan fill="#93c5fd" font-weight="600">@Clove</tspan><tspan dx="8" fill="#f3f4f6" font-weight="500">正在雪夜里优雅摸鱼 · 灵感加载中</tspan><tspan dx="3" fill="#93c5fd" font-weight="300">|<animate attributeName="opacity" values="1;1;0.08;0.08;1" keyTimes="0;0.42;0.52;0.92;1" dur="1.15s" repeatCount="indefinite"/></tspan>
+  </text>
+
+  <!-- 6. Row 2: Mock AI Composer Toolbar -->
+  <g aria-hidden="true">
+    <!-- Left: + icon -->
+    <g stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round">
+      <line x1="27" y1="121.5" x2="36" y2="121.5"/>
+      <line x1="31.5" y1="117" x2="31.5" y2="126"/>
+    </g>
+
+    <!-- Left: 4-color Gemini 4-point star -->
+    <g transform="translate(45, 113.5)" clip-path="url(#sp-star-clip)">
+      <rect x="0" y="0" width="16" height="16" fill="#4285f4"/>
+      <rect x="0" y="0" width="16" height="16" fill="url(#sp-star-red)"/>
+      <rect x="0" y="0" width="16" height="16" fill="url(#sp-star-yel)"/>
+      <rect x="0" y="0" width="16" height="16" fill="url(#sp-star-grn)"/>
+    </g>
+
+    <!-- Left: Model Selector Label -->
+    <text x="69" y="125.5" font-family="'Inter','SF Pro Text','Segoe UI','PingFang SC',sans-serif" font-size="12.2">
+      <tspan fill="#e5e7eb" font-weight="500">Gemini 4 Neon</tspan><tspan dx="6" fill="#9ca3af" font-weight="400">Extra High</tspan>
+    </text>
+
+    <!-- Left: Downward Chevron (tightened to x=218) -->
+    <path d="M 218 119.5 L 221.5 123 L 225 119.5" fill="none" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Right: Shield-Plus Icon -->
+    <g transform="translate(515, 115)" fill="none" stroke="#9ca3af" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 6.5 0.8 L 12 3.1 V 6.8 C 12 10.1 9.6 12.6 6.5 13.5 C 3.4 12.6 1 10.1 1 6.8 V 3.1 Z"/>
+      <line x1="6.5" y1="4.7" x2="6.5" y2="9.1"/>
+      <line x1="4.3" y1="6.9" x2="8.7" y2="6.9"/>
+    </g>
+
+    <!-- Right: Turbo Label -->
+    <text x="566" y="125.5" text-anchor="end" font-family="'PingFang SC','Inter','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="500" fill="#d1d5db">Turbo</text>
+
+    <!-- Right: Downward Chevron -->
+    <path d="M 571.5 119.5 L 575 123 L 578.5 119.5" fill="none" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Right: Microphone Icon -->
+    <g transform="translate(590, 114.8)" fill="none" stroke="#9ca3af" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="0.8" width="4.4" height="7.4" rx="2.2"/>
+      <path d="M 1.8 6.8 A 4.4 4.4 0 0 0 10.6 6.8"/>
+      <line x1="6.2" y1="11.2" x2="6.2" y2="13.4"/>
+    </g>
+
+    <!-- Right: Circular Blue Send Button with Specular Rim -->
+    <circle cx="626" cy="121.5" r="13.2" fill="url(#sp-send-btn)"/>
+    <circle cx="626" cy="121.5" r="12.6" fill="none" stroke="#bfdbfe" stroke-opacity="0.38" stroke-width="0.8"/>
+    <path d="M 621.2 121.5 L 630.8 121.5 M 627.2 117.9 L 630.8 121.5 L 627.2 125.1" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
